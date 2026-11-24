@@ -4,7 +4,7 @@ Open a project from **Your projects**. To return to its home screen from anywher
 
 A new project gives you shortcuts to **Add a new object** and **Add a new event**. After you add an object or an event, **Overview** also shows record counts, shortcuts to the timeline and project backup, and a list of **Recently edited objects**. Select an object card to reopen its record, or choose **View all objects** to browse the full list.
 
-![Project Overview showing quick actions, record counts and the recently edited sculpture](images/loupe-project-overview.png)
+![Sample project Overview showing quick actions, record counts and recently edited objects](images/loupe-project-overview.png)
 
 Use the sidebar to switch between **Objects**, **Provenance events**, **Actors**, **Sources** and **Timeline view**. Under **Actions**, you can import data or media, export data, or save a project file. To switch projects, open the menu with your project's title and select **Back to projects list**.
 
@@ -14,7 +14,7 @@ To find a specific record, open its section in the sidebar and use the search bo
 
 To find objects by their provenance, open **Timeline view** and select **Filters**. You can narrow the view by event type, event date range, actor or owner. For example, choose **Catalogued for auction** as the event type to review objects linked to that kind of event. Use **Clear all filters** to reset those filters. See [Timeline view](Timeline-view) for more.
 
-![Timeline view with the Filters panel open](images/loupe-project-timeline-filters.png)
+![Timeline view for the sample project with the Filters panel open](images/loupe-project-timeline-filters.png)
 
 ## Edit project details
 
