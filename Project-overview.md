@@ -10,7 +10,9 @@ Use the sidebar to switch between **Objects**, **Provenance events**, **Actors**
 
 ## Find and filter records
 
-To find a specific record, open its section in the sidebar and use the search box above the list. For example, open **Objects**, search for _Carved wooden sculpture_, and select the matching record to see its details and linked events.
+To filter the object list, select **Objects** in the sidebar and enter a title or inventory number in **Search objects…**. In the sample project, entering `100654` narrows the list to one object. Select its title to see its details and linked events. Clear the search box to show all objects again.
+
+![Objects list filtered by inventory number 100654, with one matching record](images/loupe-project-object-search.png)
 
 To find objects by their provenance, open **Timeline view** and select **Filters**. You can narrow the view by event type, event date range, actor or owner. For example, choose **Catalogued for auction** as the event type to review objects linked to that kind of event. Use **Clear all filters** to reset those filters. See [Timeline view](Timeline-view) for more.
 
