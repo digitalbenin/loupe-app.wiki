@@ -1,5 +1,3 @@
-# Provenance events
-
 ## Create a provenance event
 
 ## Link an existing event to an object

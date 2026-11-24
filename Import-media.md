@@ -1,5 +1,3 @@
-# Import media
-
 ## Choose a record type
 
 ## Select media files

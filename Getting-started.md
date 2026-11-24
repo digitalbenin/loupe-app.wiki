@@ -1,5 +1,3 @@
-# Getting started
-
 ## Open Loupe
 
 ## Create a new project

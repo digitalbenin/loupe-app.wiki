@@ -1,5 +1,3 @@
-# Introduction
-
 ## What is Loupe?
 
 Loupe is a browser-based tool for researching the provenance of cultural objects. It helps you build a record of an object's history from sources such as catalogues, accession registers and archival documents. You can record changes in ownership or custody alongside events such as loans and exhibitions.

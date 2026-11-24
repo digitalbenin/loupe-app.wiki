@@ -1,5 +1,3 @@
-# Objects
-
 ## Create or edit an object
 
 ## Inventory number, owner and link

@@ -1,5 +1,3 @@
-# Timeline view
-
 ## Open Timeline view
 
 ## Search and filter objects

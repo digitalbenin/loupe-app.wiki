@@ -1,5 +1,3 @@
-# Loupe User Guide
-
 Loupe helps you document the provenance of cultural objects. Record the events in an object's history, identify the people and institutions involved, link each event to its supporting sources, and explore that history in a timeline.
 
 Start with [Getting started](Getting-started) to create a project or explore a sample.

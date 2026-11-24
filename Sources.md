@@ -1,5 +1,3 @@
-# Sources
-
 ## Create or edit a source
 
 ## Add links and supporting files

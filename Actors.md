@@ -1,5 +1,3 @@
-# Actors
-
 ## Create or edit an actor
 
 ## Add VIAF and Wikidata identifiers

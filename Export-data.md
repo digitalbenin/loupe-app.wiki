@@ -1,5 +1,3 @@
-# Export data
-
 ## Export project data as CSV, ZIP or JSON
 
 ## Export object metadata as CSV

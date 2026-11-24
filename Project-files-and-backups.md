@@ -1,5 +1,3 @@
-# Project files and backups
-
 ## Save project file
 
 ## Import a saved project on another browser or device
