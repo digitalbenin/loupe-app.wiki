@@ -14,7 +14,7 @@ To filter the object list, select **Objects** in the sidebar and enter a title o
 
 ![Objects list filtered by inventory number 100654, with one matching record](images/loupe-project-object-search.png)
 
-To find objects by their provenance, open **Timeline view** and select **Filters**. You can narrow the view by event type, event date range, actor or owner. For example, choose **Catalogued for auction** as the event type to review objects linked to that kind of event. Use **Clear all filters** to reset those filters. See [Timeline view](Timeline-view) for more.
+To find objects by their provenance, open **Timeline view** and select **Filters**. You can narrow the view by event type, event date range, actor or owner. Use **Clear all filters** to reset those filters. See [Timeline view](Timeline-view) for more.
 
 ![Timeline view for the sample project with the Filters panel open](images/loupe-project-timeline-filters.png)
 

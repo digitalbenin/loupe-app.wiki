@@ -1,4 +1,4 @@
-An actor is a person, institution or organization involved in an object's history. Create one record for each actor you can identify, then reuse it wherever that actor appears. For example, the same museum can be the **Owner** on an object record and the **Target** in the event that records how it acquired the object.
+An actor is a person, institution or organization involved in an object's history. Create one record for each actor you can identify, then reuse it wherever that actor appears. An actor can appear as an object's **Owner** and have roles in events linked to that object.
 
 ## Create or edit an actor
 
@@ -29,7 +29,7 @@ Loupe stores the VIAF and Wikidata IDs as text. Entering an ID does not look it 
 
 ## Assign source, target and intermediary roles
 
-Assign roles on the connection between an object and a provenance event. You can give the same actor different roles on different connections. In an auction sale, the seller can be the **Source**, the buyer the **Target**, and the auction house the **Intermediary**. If the catalogue names only the auction house, record that role and leave the others empty until you have supporting evidence.
+Assign roles on the connection between an object and a provenance event. You can give the same actor different roles on different connections. In a transfer, **Source** identifies the party the object came from, **Target** the receiving party and **Intermediary** a party that helped arrange the event. Assign the roles supported by your evidence and leave unknown roles empty.
 
 1. Open an object, go to **Provenance events**, then use **Link/add event** or open an existing event row and select **Edit**. From an event page, you can also select **Edit connection** under **Linked objects**.
 2. Search for the actor in **Source actors**, **Target actors** or **Intermediary actors**. Select the matches for that role. You can add more than one actor in the same role.

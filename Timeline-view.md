@@ -96,8 +96,8 @@ Select the **events** count on an object card to open **Events of object**. This
 
 Open **References** in the event details to see sources cited on that object's connection. Select a title to open the reference in Loupe. When a reference has a URL, the external-link icon opens it in a new tab. A reference can also show a media preview if files are attached. If the tab displays **No references available**, there are no references listed for that connection.
 
-In the example below, an exhibition catalogue was added to the sample object's connection to illustrate how a saved citation appears.
+In the screenshot, **Example source** is a demonstration citation added to the sample object's connection.
 
-![References tab showing an example catalogue linked to an exhibition event for the selected object](images/loupe-timeline-references.png)
+![References tab showing a generic example source linked to the selected object's event](images/loupe-timeline-references.png)
 
 To revise a title, date or location, open the event record in [Provenance events](Provenance-events). To correct a citation or an actor's role for just one object, edit that object's connection. See [Sources](Sources#cite-a-source-on-an-objectevent-link) for the citation workflow.

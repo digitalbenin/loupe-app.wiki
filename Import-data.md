@@ -34,13 +34,13 @@ In `link` or `links`, use a full URL including its scheme. Inside `media`, use s
 This file has two complete object titles and one deliberately incomplete row. It lets you see how Loupe preserves leading zeros, reads custom fields, and reports a row it cannot import.
 
 ```csv
-title,inventoryNumber,link,media,Material
-Carved wooden sculpture,0017,,sculpture-front.jpg;sculpture-back.jpg,Wood
-Small bronze plaque,0042,,,Bronze
-,0051,,,Brass
+title,inventoryNumber,link,media,Collection
+Example object A,0017,,example-01.jpg;example-02.jpg,Collection A
+Example object B,0042,,,Collection B
+,0051,,,Collection A
 ```
 
-`Material` becomes **Custom Data**. Loupe displays the two filenames in **Import Media** for the sculpture. In the current object importer, the original `media` cell also appears in **Custom Data** when it has a value. A blank `link` cell is fine. The row containing `0051` is skipped because it has no title.
+`Collection` becomes **Custom Data**. Loupe displays the two filenames in **Import Media** for record `0017`. In the current object importer, the original `media` cell also appears in **Custom Data** when it has a value. A blank `link` cell is fine. The row containing `0051` is skipped because it has no title.
 
 ### Prepare event dates and types
 

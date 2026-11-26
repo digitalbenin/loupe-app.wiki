@@ -26,17 +26,17 @@ If you already have a backup downloaded with **Save project file**, select **Imp
 
 ## Record your first object's provenance
 
-This example records a carved wooden sculpture listed in an auction catalogue. You can follow the same steps with your own object and source.
+To get started, create an object, link an event and add a source for that connection.
 
-1. From an empty project's **Overview**, select **Add a new object**. Enter _Carved wooden sculpture_ in **Title**, add an inventory number if you have one, and select **Create Object**.
+1. From an empty project's **Overview**, select **Add a new object**. Enter a **Title**, such as _Example object_, add an inventory number if you have one, and select **Create Object**.
 
-   ![Object form with the example sculpture title entered](images/loupe-start-create-object.png)
+   ![Object form with a generic example title](images/loupe-start-create-object.png)
 
 2. On the object page, go to **Provenance events** and select **Link/add event**. Choose **Create a new event**. If you already recorded the sale elsewhere in the project, choose **Link existing event**.
 
    ![The dialog offers a choice between creating and linking an event](images/loupe-start-add-link.png)
 
-3. Give the event a title such as _Sculpture listed for auction_ and select **Catalogued for auction** as its type. Enter the date if you know it. Select **Save and set** to continue to the link details.
-4. Under **References**, choose **Create new reference**, enter the catalogue title and select **Create and select**. Use **Notes** to record details such as the lot number or page. Select **Save** to link the event and its source to the object.
+3. Give the event a title and select the type that fits your evidence. Enter the date if you know it. Select **Save and set** to continue to the link details.
+4. Under **References**, choose **Create new reference**, enter the source title and select **Create and select**. Use **Notes** to record details such as a page number or record identifier. Select **Save** to link the event and its source to the object.
 
 The event now appears in the object's **Provenance events** section. See [Dates and uncertainty](Dates-and-uncertainty) for partial dates and [Timeline view](Timeline-view) for exploring the histories in your project.

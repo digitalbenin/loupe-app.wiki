@@ -25,7 +25,7 @@ Under **Qualifier**, choose the description that matches what you know. Precisio
 | Choose | Example | Stored EDTF | Loupe date label |
 | --- | --- | --- | --- |
 | **Exact** | The source gives 1897 without qualification. Year precision still leaves the month and day unspecified. | `1897` | 1897 |
-| **Approximate** | A catalogue says “circa 1897.” | `1897~` | 1897 (approximate) |
+| **Approximate** | A source says “circa 1897.” | `1897~` | 1897 (approximate) |
 | **Uncertain** | An annotation suggests “1897?” | `1897?` | 1897 (uncertain) |
 | **Uncertain and approximate** | A date around 1897 is suggested and the attribution of that date is itself uncertain. | `1897%` | 1897 (uncertain and approximate) |
 
@@ -35,13 +35,13 @@ For “circa 1897,” select **Single date**, set **Precision** to **Year**, ent
 
 ## Record date ranges and open intervals
 
-Choose **Period** when the evidence gives you a span or a one-sided bound. Loupe shows a **Start Bound** and an **End Bound**. You can set the precision and qualifier independently on each known end. For example, if an exhibition ran from May 2007 to September 2008, use **Month** for both ends and check for `2007-05/2008-09`.
+Choose **Period** when the evidence gives you a span or a one-sided bound. Loupe shows a **Start Bound** and an **End Bound**. You can set the precision and qualifier independently on each known end. For example, for an event from May 2007 to September 2008, use **Month** for both ends and check for `2007-05/2008-09`.
 
 Each end also has a **Type**. Choose **Known date** when you can enter a value, **Unknown** when the endpoint is missing or unknown, or **Open** when you want to represent an interval with no specified limit on that side. The stored value uses a slash to separate the two ends. An unknown endpoint is empty and an open endpoint is written as `..`.
 
 | Example | Start Bound | End Bound | Stored EDTF | Loupe date label |
 | --- | --- | --- | --- | --- |
-| Exhibition ran from May 2007 to September 2008 | May 2007 | September 2008 | `2007-05/2008-09` | May 2007 to Sep 2008 |
+| Event ran from May 2007 to September 2008 | May 2007 | September 2008 | `2007-05/2008-09` | May 2007 to Sep 2008 |
 | A period ended in 1930 and its actual start is unknown | Unknown | 1930 | `/1930` | unknown start to 1930 |
 | The evidence gives an upper bound of 1930 and no lower bound | Open | 1930 | `../1930` | open start to 1930 |
 | A period began in 1975 and has an open end | 1975 | Open | `1975/..` | 1975 to open end |

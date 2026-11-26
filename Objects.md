@@ -9,14 +9,14 @@ Open a project and select **Objects** in the left sidebar. Use **Search objects�
 ### Create a record from scratch
 
 1. Select **Create Object** above the list.
-2. Enter a **Title** that will help you recognize the item later, such as _Carved wooden sculpture_. The title is required. You can add the inventory number, owner, catalogue link, custom data and images as you find them.
+2. Enter a **Title** that will help you recognize the item later, such as _Example object_. The title is required. You can add the inventory number, owner, catalogue link, custom data and images as you find them.
 3. Select **Create Object** at the bottom of the form. Loupe opens the new record, where you can review the details and start linking provenance events.
 
 ![The Create Object form with a title entered and fields for inventory number, owner, link and custom data](images/loupe-start-create-object.png)
 
 ### Edit an existing record
 
-Open the object from the list. Under **Object info**, edit the fields you want to update, then select **Save changes** at the bottom of the page. For example, if you start with a working title and later identify the object in a museum catalogue, you can update the title, enter the inventory number and paste the catalogue link in one edit. The **Activity** area on the right shows when the Loupe record was created and last updated.
+Open the object from the list. Under **Object info**, edit the fields you want to update, then select **Save changes** at the bottom of the page. You can update the title, inventory number and link together as you identify the object. The **Activity** area on the right shows when the Loupe record was created and last updated.
 
 ### Import objects from a spreadsheet
 
@@ -36,13 +36,13 @@ Use these fields to make it easier to identify the object and trace where its ca
 
 ### Add or remove custom data
 
-Use **Custom fields** for details that help with your research and have no dedicated field in the form. Under **Custom Data**, type the field name in **Key** and the information in **Value**. For example, enter `Material` as the key and `Wood` as the value. Loupe adds another blank row as you type, so you can add a separate detail such as `Dimensions` with a value that includes the unit.
+Use **Custom fields** for details that help with your research and have no dedicated field in the form. Under **Custom Data**, type the field name in **Key** and the information in **Value**. For example, enter `Collection` as the key and `Collection A` as the value. Loupe adds another blank row as you type. Add details in separate rows so each key describes a single field.
 
 Reuse the same spelling and capitalization for keys you use across several records. This makes the records easier to compare, especially when you export them to a spreadsheet. To remove an entry, select the trash icon beside its row and save your changes.
 
 ### Attach or remove images
 
-Scroll to **Media**. Click the upload area to choose files, or drag images into it from your file manager. You can attach several views of the same object, such as an overall photograph and a close-up of an inventory mark. Check the previews before saving to make sure the files belong to this record.
+Scroll to **Media**. Click the upload area to choose files, or drag images into it from your file manager. You can attach several views of the same object, such as overview and detail photographs. Check the previews before saving to make sure the files belong to this record.
 
 Use the remove control on an image preview if you selected the wrong file or want to detach an existing image. Select **Save changes** after editing media on a saved object. To attach images to many records at once, use the project’s [Import media](Import-media) workflow.
 
@@ -60,9 +60,9 @@ Select the paragraph icon for **Text view** to read the linked events as a narra
 
 1. Select **Link/add event**. Choose **Create a new event** if you are recording it for the first time, or **Link existing event** if it is already in the project.
 2. For a new event, enter its type and any known details, such as its date and location. Select **Save and set** to return to the link. For an existing event, select it from the list and confirm the selection.
-3. On the link, add the actors and references that apply to this object. Use **Notes** for object-specific details, such as a catalogue’s lot number or a discrepancy you found while checking sources. Select **Save** to connect the event to the object.
+3. On the link, add the actors and references that apply to this object. Use **Notes** for object-specific details, such as a reference locator or a discrepancy in the evidence. Select **Save** to connect the event to the object.
 
-If several objects were catalogued in the same auction, you can reuse the auction event and cite the entry relevant to each object on its own link. See [Provenance events](Provenance-events) for more about recording the events themselves.
+If an event concerns multiple objects, reuse the event and record the relevant evidence on each connection. See [Provenance events](Provenance-events) for more about recording the events themselves.
 
 ### Correct or remove a link
 

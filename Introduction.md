@@ -11,7 +11,7 @@ Each project brings together the objects you are researching and the evidence yo
 - **[Actors](Actors)** are the people, institutions and organizations involved. When you link an event to an object, you can record the roles the actors played for that object.
 - **[Sources](Sources)** document the evidence behind a record. When you link an event to an object, you can cite sources and add notes about what they tell you.
 
-For example, if an auction catalogue lists a sculpture in a sale, create a record for the sculpture and an auction event. Link the two, add the auction house as an actor and cite the catalogue as a source. If the catalogue lists other objects in the same sale, you can link them to the same event and record the evidence for each object.
+Create an object record and link it to the events you can document. Add the actors and sources that apply to each connection. When an event concerns several objects, reuse the event and record the evidence for each object on its own connection.
 
 ## Where project data is stored
 
