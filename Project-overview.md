@@ -1,3 +1,5 @@
+# Project overview
+
 ## Overview and recent objects
 
 Open a project from **Your projects**. To return to its home screen from anywhere in the project, select **Overview** in the sidebar.
@@ -7,6 +9,8 @@ A new project gives you shortcuts to **Add a new object** and **Add a new event*
 ![Sample project Overview showing quick actions, record counts and recently edited objects](images/loupe-project-overview.png)
 
 Use the sidebar to switch between **Objects**, **Provenance events**, **Actors**, **Sources** and **Timeline view**. Under **Actions**, you can import data or media, export data, or save a project file. To switch projects, open the menu with your project's title and select **Back to projects list**.
+
+---
 
 ## Find and filter records
 
@@ -18,11 +22,15 @@ To find objects by their provenance, open **Timeline view** and select **Filters
 
 ![Timeline view for the sample project with the Filters panel open](images/loupe-project-timeline-filters.png)
 
+---
+
 ## Edit project details
 
 1. Select the project title at the top of the sidebar to open its menu.
 2. Choose **Edit project**.
 3. Update the **Title** or **Description**, then select **Save project**.
+
+---
 
 ## Delete a project
 

@@ -1,6 +1,10 @@
+# Sources
+
 A source is a record of the evidence you rely on, such as an auction catalogue, an accession register, an archival document or a published article. Loupe calls this record a **Reference** in forms and event connections. Open **Sources** in the sidebar to find these records.
 
 Create one reference for a source you expect to cite again. Cite it on each object–event connection it supports. Put a page or entry number on the connection to identify the relevant part of the source.
+
+---
 
 ## Create or edit a source
 
@@ -15,13 +19,21 @@ Open **Sources** and use the search box above the list to check for an existing 
 
 To update a source, open its record, edit the fields and select **Save changes**. Updating the reference lets its connections point to the same corrected record. Use **Import data** and choose **References** if you have a spreadsheet of sources to add. See [Import data](Import-data).
 
+---
+
 ## Add links and supporting files
 
+### Link to a source
+
 Use **Link** for a full web address, such as a catalogue landing page or an archival finding aid. If a source is available only in print or in an archive, you can leave the link blank and use **Description** to explain how to locate it.
+
+### Attach a supporting file
 
 To attach a document, open the reference and choose a file under **Media**, or drag it into the upload area. Loupe's source form lists JPG, PNG, WEBP, GIF and PDF. For example, attach a PDF or a scan of the relevant page. Check the preview, then select **Save changes**. To remove an attachment, use the remove control on its preview and save the record again.
 
 ![Reference detail page showing the Title, Link, Description and Media fields](images/loupe-sources-detail.png)
+
+---
 
 ## Cite a source on an object–event link
 
@@ -35,6 +47,8 @@ Open the connection you want to support. From an object, expand the event in **P
 ![Saved object–event connection reopened for editing, with Example source listed under References](images/loupe-sources-citation.png)
 
 Keep shared source details in the reference record. Add each object's page number, entry number or interpretation to its own connection notes. See [Provenance events](Provenance-events) for how the shared event and individual connections fit together.
+
+---
 
 ## Correct or remove a citation
 

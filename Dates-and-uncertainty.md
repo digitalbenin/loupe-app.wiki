@@ -1,4 +1,8 @@
+# Dates and uncertainty
+
 Provenance records often give you a year, a range, or an estimate. Loupe uses Extended Date/Time Format (EDTF) so you can record that information without filling in a month or day the source never gave you. Loupe uses the stored value to generate a date label and, when it can parse the date for the timeline, position the event. Use notes and references to explain what the source says and how you interpreted it.
+
+---
 
 ## Enter a date
 
@@ -18,6 +22,8 @@ Leave the date blank if the evidence gives you no date or usable bound. You can 
 
 If your source gives a time of day, **Include time** is available for an exact single date with a known year, month and day. For example, entering 23:20 for 12 April 1985 stores `1985-04-12T23:20:00`. Periods use date bounds without times.
 
+---
+
 ## Record approximate or uncertain dates
 
 Under **Qualifier**, choose the description that matches what you know. Precision describes how much of the calendar date you know. The qualifier captures how sure you are about that date.
@@ -32,6 +38,8 @@ Under **Qualifier**, choose the description that matches what you know. Precisio
 For “circa 1897,” select **Single date**, set **Precision** to **Year**, enter `1897`, and choose **Approximate**. Check that Loupe shows `1897~`. In the event or connection notes, record the original wording if it helps someone assess the date later.
 
 ![Guided date editor showing a year of 1897 with the Approximate qualifier and stored value 1897~](images/loupe-dates-approximate.png)
+
+---
 
 ## Record date ranges and open intervals
 
@@ -50,9 +58,13 @@ Each end also has a **Type**. Choose **Known date** when you can enter a value, 
 
 If the source says “before 1930” or “by 1930,” keep that wording in your notes. The one-sided range records a bound, while the original wording tells readers how to interpret it.
 
+---
+
 ## Enter EDTF directly
 
 Turn off **Guided input** to type or paste a value such as `1897~` or `2007-05/2008-09`. This is useful when your research data already contains EDTF. Check the summary and correct any validation message before saving. When Loupe opens a stored value that it cannot represent in the guided controls, it shows that value in raw mode. Switching on **Guided input** in this case clears the field.
+
+---
 
 ## Check the timeline and date filters
 

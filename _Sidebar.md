@@ -2,7 +2,7 @@
 
 **Start here**
 
-- [Introduction](Introduction)
+- [Introduction](Home#what-is-loupe)
 - [Getting started](Getting-started)
 - [Project overview](Project-overview)
 

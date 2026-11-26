@@ -1,6 +1,10 @@
+# Import media
+
 Use **Import media** to attach a batch of local files to objects or sources already in your Loupe project. Loupe proposes matches based on filenames and record identifiers. The review step shows where each file would go before you save the batch.
 
 For example, after importing an object spreadsheet, you can select a folder of photographs and let Loupe find the records that share their inventory numbers. For a single attachment whose filename is hard to match, you can also open the object or source and add it directly under **Media**.
+
+---
 
 ## Choose a record type
 
@@ -14,6 +18,8 @@ Open the project and select **Import media** under **Actions** in the sidebar. I
 ![Choose entity step offering Objects and References for a media import](images/loupe-import-media-choose.png)
 
 Use separate batches for objects and references. If Loupe reports that no records of the selected type are available, create those records first or bring them in with [Import data](Import-data).
+
+---
 
 ## Select media files
 
@@ -43,6 +49,8 @@ The project contains two example records. **Example object A** has inventory num
 | `unassigned.jpg` | Has no matching identifier in this project and is skipped. |
 
 The screenshots use four photographs from Digital Benin. The files were renamed for this exercise, and their assignments illustrate Loupe’s matching rules. [Photo 1](https://digitalbenin.org/api/assets/images/8q01xvhz/development/abb6d4557b075f53edf825b3b44ffa2d71ba727f-848x1080.jpg?w=400&q=75&auto=format) · [Photo 2](https://digitalbenin.org/api/assets/images/8q01xvhz/development/6f305a2777f0588b0410474b0e18f2714af9fa0c-2927x3000.jpg?w=400&q=75&auto=format) · [Photo 3](https://digitalbenin.org/api/assets/images/8q01xvhz/development/a70dda69862ec7aedd03834b5eb55bd65dcc1fc8-963x1200.jpg?w=400&q=75&auto=format) · [Photo 4](https://digitalbenin.org/api/assets/images/8q01xvhz/development/b397fec91a48ce41b292167679597986c645a713-3764x4195.jpg?w=400&q=75&auto=format)
+
+---
 
 ## Review matches and import
 

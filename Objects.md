@@ -1,4 +1,8 @@
+# Objects
+
 An object record is the starting point for documenting the history of a cultural item. It holds the information that identifies the item, such as its title and inventory number, alongside images and any extra details you want to keep. The same record brings together the provenance events you have linked to that item.
+
+---
 
 ## Create or edit an object
 
@@ -22,6 +26,8 @@ Open the object from the list. Under **Object info**, edit the fields you want t
 
 Use **Import data** above the Objects list to bring in several records from a CSV file. Start from Loupe’s template so the columns match what the importer expects. Keep inventory numbers as text in your spreadsheet when they have leading zeros. Review the records Loupe reads from the file before importing them. The [Import data guide](Import-data) covers the full process.
 
+---
+
 ## Inventory number, owner and link
 
 Use these fields to make it easier to identify the object and trace where its catalogue information came from.
@@ -31,6 +37,8 @@ Use these fields to make it easier to identify the object and trace where its ca
 - **Link** holds a web address for the object, such as its page in an online collection catalogue. Cite the evidence for a particular provenance event through the event link, where you can also explain which part of the source supports it.
 
 ![Object 100654 in the sample project, showing its basic information and the navigation to its provenance events](images/loupe-objects-detail.png)
+
+---
 
 ## Custom fields and media
 
@@ -45,6 +53,8 @@ Reuse the same spelling and capitalization for keys you use across several recor
 Scroll to **Media**. Click the upload area to choose files, or drag images into it from your file manager. You can attach several views of the same object, such as overview and detail photographs. Check the previews before saving to make sure the files belong to this record.
 
 Use the remove control on an image preview if you selected the wrong file or want to detach an existing image. Select **Save changes** after editing media on a saved object. To attach images to many records at once, use the project’s [Import media](Import-media) workflow.
+
+---
 
 ## View linked provenance events
 
@@ -68,6 +78,8 @@ If an event concerns multiple objects, reuse the event and record the relevant e
 
 Expand an event row in the object timeline and select **Edit** to revise the link. Use **Remove** and confirm if that event was linked to the wrong object. Removing the link detaches the event from this object. The event remains available in the project and on any other objects linked to it.
 
+---
+
 ## Export objects and their provenance
 
 Open a record and select **Export object** in the upper-right corner. Choose a format based on what you want to reuse.
@@ -82,6 +94,8 @@ Open a record and select **Export object** in the upper-right corner. Choose a f
 | **Export provenance events (JSON)** | Structured event data for use in another tool or workflow. |
 
 To generate a single PDF for every object in the project, go back to **Objects** and choose **Export all objects as PDF**. Select **Generate PDF**, wait for the report to finish, then select **Download PDF**. See [PDF reports](PDF-reports) and [Export data](Export-data) for more on these formats.
+
+---
 
 ## Delete an object
 

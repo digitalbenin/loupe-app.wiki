@@ -1,4 +1,8 @@
+# Actors
+
 An actor is a person, institution or organization involved in an object's history. Create one record for each actor you can identify, then reuse it wherever that actor appears. An actor can appear as an object's **Owner** and have roles in events linked to that object.
+
+---
 
 ## Create or edit an actor
 
@@ -12,6 +16,8 @@ Select **Actors** in the project sidebar. Search for an actor by name before cre
 4. Select **Create Actor** to save the record.
 
 To update an actor, open its name from the list, edit the fields, then select **Save changes**. If you have an actor register in a spreadsheet, use **Import data** and follow the [CSV import workflow](Import-data).
+
+---
 
 ## Add VIAF and Wikidata identifiers
 
@@ -27,6 +33,8 @@ Loupe stores the VIAF and Wikidata IDs as text. Entering an ID does not look it 
 
 ![An actor record showing Name, Description, VIAF ID, Wikidata ID and Links](images/loupe-actors-detail.png)
 
+---
+
 ## Assign source, target and intermediary roles
 
 Assign roles on the connection between an object and a provenance event. You can give the same actor different roles on different connections. In a transfer, **Source** identifies the party the object came from, **Target** the receiving party and **Intermediary** a party that helped arrange the event. Assign the roles supported by your evidence and leave unknown roles empty.
@@ -39,6 +47,8 @@ Assign roles on the connection between an object and a provenance event. You can
 ![The connection editor with separate selectors for source, target and intermediary actors](images/loupe-events-connection.png)
 
 To correct a role, edit the connection, remove the actor from that role, and choose the correct one. Expand the event in the object's timeline to check the result. In the project-wide [Timeline view](Timeline-view), open **Filters** and use **Event actors** to find events involving an actor. You can narrow the filter to a specific role.
+
+---
 
 ## Assign an owner or remove an actor
 

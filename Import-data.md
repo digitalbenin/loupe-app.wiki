@@ -1,6 +1,10 @@
+# Import data
+
 Use **Import data** to bring a spreadsheet of research records into an existing Loupe project. Each CSV file imports one kind of record. If you have objects, actors, events and sources in the same workbook, prepare a separate CSV for each kind.
 
 The import creates new records. It can keep filenames for later attachment, while object ownership, actor roles, event links and citations are set up in the project after import. To reopen a whole project saved from Loupe, use **Import a project** from the projects screen. See [Project files and backups](Project-files-and-backups).
+
+---
 
 ## Choose a record type and download its CSV template
 
@@ -18,6 +22,8 @@ Start with a fresh template for each type. The headers are the names Loupe uses 
 | **Actors** | `name`, `description`, `viafId`, `wikidataId`, `links` | Enter a name on every row. Use a pipe (`\|`) between multiple URLs in `links`. Loupe ignores extra columns. |
 | **Events** | `title`, `type`, `dateEdtf`, `locationStart`, `locationEnd`, `description`, `notes`, `price`, `currency` | An event title may be empty. Enter a type from **Allowed values** and use EDTF for dates. Loupe ignores extra columns. |
 | **References** | `title`, `link`, `description` | Enter a title on every row. The optional `media` column holds filenames. Loupe ignores other extra columns. |
+
+---
 
 ## Prepare and upload a CSV file
 
@@ -53,6 +59,8 @@ Use **Allowed values** on the upload step as the reference for event types. Loup
 On **Upload CSV**, choose the CSV file or drag it into the upload area. Check the displayed filename and select **Next**. If Loupe reports a file-level error, fix the CSV and upload it again. A missing standard header or an unterminated quoted cell prevents Loupe from opening the review.
 
 ![Upload CSV step for Objects, with the Download template link and file upload area](images/loupe-import-data-upload.png)
+
+---
 
 ## Review and import records
 

@@ -1,4 +1,8 @@
+# Timeline view
+
 **Timeline view** brings the histories of several objects onto a shared time axis. You can compare when events took place, look for objects connected to the same actor or type of event, and open individual events to review the evidence behind them. The examples below use Loupe's provenance research sample project.
+
+---
 
 ## Open Timeline view
 
@@ -9,6 +13,8 @@ Open a project and select **Timeline view** in the left sidebar. If you are on a
 The counts above the chart describe the current result. The object count includes objects with matching linked events. The event count counts distinct event records, so one event linked to several objects can appear in several lanes while counting once at the top. The button on an individual object card counts that object's displayed events. Scroll down through the lanes to load more results as you approach the bottom.
 
 If a new project has no objects, the timeline offers shortcuts to create one or import objects from CSV. To put an object on the timeline, connect it to at least one [provenance event](Provenance-events). The object record also has its own [provenance timeline](Objects#view-linked-provenance-events) for reviewing that object's history on its own.
+
+---
 
 ## Search and filter objects
 
@@ -50,6 +56,8 @@ In **Event actors**, select the checkbox beside an actor's name to match their i
 
 By default, selecting several actors matches events involving any of them. Use the overlapping-circles button beside **Event actors** to require all selected actors on the same object–event connection. For example, select one party as **source** and another as **target**, then turn on this mode to look for connections that record both roles together. Selecting multiple role badges for the same actor matches any of those roles.
 
+---
+
 ## Use the legend and zoom controls
 
 ### Read event marks and uncertainty
@@ -73,6 +81,8 @@ The magnifying-glass buttons at the top of the chart zoom in and out. Zoom in wh
 Use the left and right arrow buttons next to the zoom controls to pan across the axis. You can also scroll horizontally within the chart. The object cards stay at the left as you move through time. If a small arrow appears at the edge of an event row, select it to scroll directly to that event.
 
 ![Zoomed timeline with small arrows pointing to events outside the visible date range](images/loupe-timeline-zoom.png)
+
+---
 
 ## Inspect events and their sources
 

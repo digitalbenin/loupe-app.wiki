@@ -1,12 +1,18 @@
+# Provenance events
+
 A provenance event records something that happened in an object's history, such as an auction, a loan, a transfer or an exhibition. You can create an event before you know every detail. As your research develops, you can refine the date and add evidence for each object involved.
 
 When several objects are involved in one event, create the event once and link each object to it. Store the shared date and place on the event. Put object-specific details and supporting references on each connection.
+
+---
 
 ## Find and review events
 
 Select **Provenance events** in the project sidebar. The list shows the event type, dates, locations and number of linked objects where available. Use the search box to find an event you may have entered already, then select its title to open it. An event's detail page has two sections. **Event info** contains the shared description, while **Linked objects** shows how that event relates to particular objects.
 
 ![Provenance events list in the sample project, with dates and linked-object counts](images/loupe-events-list.png)
+
+---
 
 ## Create a provenance event
 
@@ -26,6 +32,8 @@ You can start from the events list when you want to record an event before decid
 2. Select **Link/add event**, then **Create a new event**.
 3. Fill in the event form and select **Save and set** to return to the connection. Add the actors, references or notes relevant to the object, then select **Save** to link it.
 
+---
+
 ## Link an existing event to an object
 
 From an object record, choose **Link/add event** → **Link existing event**. Search for the event or narrow the list by type. Select it and confirm your selection. Review the connection, add any evidence specific to this object, then select **Save**.
@@ -35,6 +43,8 @@ You can also work from the event itself. Open **Linked objects** and select **Li
 You can select several objects together when the same actors, references and notes apply to all of them. Loupe copies the connection details to each selected object. Use **Edit connection** afterward to add object-specific details to an individual connection.
 
 ![An event’s Linked objects section showing its connections and the Link object action](images/loupe-events-linked-objects.png)
+
+---
 
 ## Record event type, date and locations
 
@@ -49,6 +59,8 @@ You can select several objects together when the same actors, references and not
 
 To revise the shared details, open **Event info**, make your changes, then select **Save changes**. Those details are used wherever the event is linked. To revise evidence specific to one object, edit that object's connection.
 
+---
+
 ## Add actor roles, references and notes to an object–event link
 
 The connection records how a particular object was involved in the event. Open it while linking an object, or select **Edit connection** next to an existing entry under **Linked objects**.
@@ -61,9 +73,15 @@ The connection records how a particular object was involved in the event. Open i
 
 Select **Save**, then check the object in **Linked objects** or open its individual timeline. The project-wide [Timeline view](Timeline-view) lets you review event histories across multiple objects.
 
+---
+
 ## Unlink or delete an event
 
+### Unlink an event from an object
+
 Use **Unlink** next to an object in **Linked objects** if the object was connected to the wrong event. You can also remove the connection from the object's timeline. This removes that object's connection and its link-specific details. The event and its other connections remain in the project. To remove several connections from the same event, select their checkboxes, choose **Delete selected**, and review the confirmation.
+
+### Delete the event record
 
 Use **Delete event** on the event page when the event record itself should be removed from the project. Confirming this also removes its connections to all linked objects. If you need a copy before deleting it, see [Project files and backups](Project-files-and-backups).
 

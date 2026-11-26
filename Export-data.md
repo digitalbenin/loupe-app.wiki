@@ -1,6 +1,10 @@
+# Export data
+
 Use **Export data** to take research records out of Loupe for analysis, sharing or reuse. You can export a whole project or download the metadata and provenance events for a single object. Choose the format according to the records and relationships you need.
 
 To reopen a project in Loupe later, use **Save project file**. See [Project files and backups](Project-files-and-backups). To share a readable report, see [PDF reports](PDF-reports).
+
+---
 
 ## Export project data as CSV, ZIP or JSON
 
@@ -40,6 +44,8 @@ The ZIP is an export for reuse. Its tables follow a different layout from the [C
 
 Each object in the project export has its own entry. An object with no links has an empty `linkedEvents` array. For one that has links, inspect the nested `event` and `relation` fields to distinguish the shared event from the evidence and notes specific to that object. The linked actor and reference data are included within the corresponding event entry. Unlinked events, actors and sources do not appear as separate collections in this format.
 
+---
+
 ## Export object metadata as CSV
 
 1. Open **Objects** and select the object you want.
@@ -49,6 +55,8 @@ Each object in the project export has its own entry. An object with no links has
 The CSV contains one data row with the object's title, inventory number, current owner and link. Each **Custom Data** key becomes a separate column. This option is useful for reusing the description of an individual object without downloading the rest of the project.
 
 ![Export object menu showing the metadata and provenance download options](images/loupe-export-data-object-menu.png)
+
+---
 
 ## Export an object's provenance events as CSV or JSON
 

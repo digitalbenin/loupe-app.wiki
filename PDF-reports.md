@@ -1,6 +1,10 @@
+# PDF reports
+
 Use a PDF report when you want a readable copy of an object's information and provenance that you can review, print or share. Loupe can generate a report for the object you have open or combine the reports for every object in the project into one PDF.
 
 For a spreadsheet or structured data, see [Export data](Export-data). To save a project you can reopen in Loupe, see [Project files and backups](Project-files-and-backups).
+
+---
 
 ## Export a PDF report for one object
 
@@ -28,6 +32,8 @@ Below the timeline, **Provenance event details** gives each linked event its own
 ![Provenance timeline and event details from the exported PDF for the example object](images/loupe-pdf-provenance.png)
 
 The PDF shows a selection of fields for reading. For example, the event entry's **Notes** field contains the shared event notes, and **References** prints the reference titles. To review notes on an individual connection, intermediary actors or source attachments, open the connection in Loupe. To reuse structured connection notes, see the JSON options in [Export data](Export-data). See [Dates and uncertainty](Dates-and-uncertainty) for how to read the stored EDTF values.
+
+---
 
 ## Export all objects as a single PDF
 

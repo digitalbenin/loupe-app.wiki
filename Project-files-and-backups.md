@@ -1,4 +1,8 @@
+# Project files and backups
+
 Loupe stores projects in the browser where you work. A project file gives you a dated copy of your records that you can reopen in Loupe, including on another browser or device. Save a copy before clearing site data, changing browsers or making changes you may need to recover from.
+
+---
 
 ## Save project file
 
@@ -15,6 +19,8 @@ The file includes the project title and description, objects and their custom da
 Loupe keeps remote media URLs in the file. If a locally stored attachment has a recorded source URL, the backup uses that URL in place of the local copy. The project file contains no media file bytes. A local upload without a source URL is omitted from the backup. Media loaded by URL also depends on that address remaining available.
 
 Keep the original files separately if you need to restore local photos or documents. The optional media in a [ZIP data export](Export-data#use-a-zip-to-keep-the-tables-separate) covers eligible local AVIF images. Keep the originals for the complete set of attachments.
+
+---
 
 ## Import a saved project on another browser or device
 
@@ -37,6 +43,8 @@ On **Overview**, compare the record counts with the project you saved. Open an o
 ### If Loupe cannot open the file
 
 Use the JSON downloaded through **Save project file**. The JSON from **Export data** and the CSV templates belong to separate workflows. If Loupe reports an unsupported backup or invalid JSON, check that you selected the correct, complete download. If you still have access to the original project, save a fresh project file and try importing that copy.
+
+---
 
 ## Keep a backup of browser data
 
